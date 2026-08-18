@@ -1,0 +1,20 @@
+                                    Scanned vs. ground-truth text, wide by document
+
+  Obs   DOC             TEXT_ARIAL_HIGH                     TEXT_GT                 TEXT_TNR_LOW
+    1  doc1  Hello World this is a scan  Hello World this is a scan
+    2  doc2                              Hello World this is a scan  Hcllo VVorld tlus is a scan
+
+                                    Scanned vs. ground-truth text, wide by document
+
+    doc1
+    doc2
+Hello World this is a scan
+Hello World this is a scan
+       1
+
+    doc1
+    doc2
+Hcllo VVorld tlus is a scan
+Hello World this is a scan
+      10
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_levenshtein_edit_distance",
+  "source_file": "FullModifiedLevenshtein.sas",
+  "source_blob_sha": "5fae9a3f6db38f043c678c86df929ae97b4b8f1e",
+  "source_commit": "7c4a479e7663111b30302a3c4a47cc80aba0197c",
+  "notes": "Ports the full pipeline: file-list split into scan_list/gt_list by the *_gt.txt naming convention, NOTPRINT cleanup, PROC TRANSPOSE to wide, then the PROC IML modified-Levenshtein edit-distance routine (insert/delete cost 1, replace cost 2) and per-document distance print. The hardcoded Windows dir-pipe file read is replaced with two small inline DATALINES blocks (one scanned/OCR text, one ground truth) following the same doc/font/dpi naming convention. The upstream chop() helper relies on SUBSTR(scalar, vector-of-positions, 1) broadcasting to a character vector per SAS/IML docs; Jenner currently collapses that to a scalar (filed as a regression test), so chop() here is rewritten as an explicit position-by-position loop with the same net effect, so the bundle demonstrates the author's actual edit-distance algorithm working end to end."
+}
