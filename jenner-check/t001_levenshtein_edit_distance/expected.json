@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T00:44:30Z",
+  "_captured_run_id": "r_33000637b80940379085c63f5ccf7867",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote all_list (4 rows, 1 columns).",
+    "NOTE: Wrote temp_all (4 rows, 9 columns).",
+    "NOTE: PROC TRANSPOSE data=temp_all",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
